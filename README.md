@@ -21,22 +21,18 @@ An apparel retailer ran discounts, promo codes, and shipping offers on 43% of al
 <tr>
 <td align="center" width="25%" valign="top">
 <h1>3,900</h1>
-<hr>
 transactions analyzed
 </td>
 <td align="center" width="25%" valign="top">
 <h1>8</h1>
-<hr>
 incremental regression models
 </td>
 <td align="center" width="25%" valign="top">
 <h1>R² < 1%</h1>
-<hr>
 promotions explain almost nothing
 </td>
 <td align="center" width="25%" valign="top">
 <h1>~0</h1>
-<hr>
 promotion elasticity across all levers
 </td>
 </tr>
@@ -63,7 +59,7 @@ promotion elasticity across all levers
 | **Domain** | Retail marketing, promotion effectiveness |
 |---|---|
 | **Context** | Quantitative marketing analysis for a U.S. apparel retailer |
-| **Course** | MAX 526 -- Quantitative Models for Marketing, Illinois Institute of Technology |
+| **Course** | MAX 526 -- Quantitative Models for Marketing, Stuart School of Business |
 | **Tools** | SAS (PROC REG, PROC MEANS, PROC FREQ, PROC TABULATE) |
 | **Methods** | OLS regression (incremental + consolidated), elasticity analysis |
 | **Dataset** | 3,900 transactions, 22 variables after dummy encoding |
