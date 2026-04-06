@@ -1,0 +1,22 @@
+# SAS
+*.sas7bdat
+*.sas7bcat
+*.log
+*.lst
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp
+*.tmp
+*.bak
