@@ -1,0 +1,99 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA shopping_trend
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote shopping_trend (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=shopping_trend
+
+NOTE: PROC PRINT completed: 10 observations printed, 12 variables
+NOTE: PROC CONTENTS data=shopping_trend
+
+NOTE: PROC CONTENTS completed: 100 observations, 12 variables
+NOTE: DATA shoptrend_clean
+
+
+NOTE: Read 100 rows from shopping_trend.
+NOTE: Wrote shoptrend_clean (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_discount_applied.spec.json
+NOTE: ODS plot written: freq_promo_code_used.spec.json
+NOTE: ODS plot written: freq_shipping_type.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_gender.spec.json
+NOTE: ODS plot written: freq_subscription_status.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC TABULATE
+NOTE: DATA shoptrend_final
+
+
+NOTE: Read 100 rows from shoptrend_clean.
+NOTE: Wrote shoptrend_final (100 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=shoptrend_final
+
+NOTE: PROC REG: processed 8 job(s) in batch
+NOTE: PROC REG data=shoptrend_final
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: OUTEST dataset est_increment_reg written with 1 observations.
+NOTE: PROC MEANS
+NOTE: Output dataset means_full has 1 observations and 26 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA elasticity_full
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: PROC PRINT data=elasticity_full
+
+NOTE: PROC PRINT completed: 1 observations printed, 24 variables
+NOTE: PROC REG data=shoptrend_final
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: OUTEST dataset est_promo_only written with 1 observations.
+NOTE: PROC MEANS
+NOTE: Output dataset means_promo has 1 observations and 10 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA elasticity_promo
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: PROC PRINT data=elasticity_promo
+
+NOTE: PROC PRINT completed: 1 observations printed, 8 variables
+NOTE: PROC REG data=shoptrend_final
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: OUTEST dataset est_nonpromo written with 1 observations.
+NOTE: PROC MEANS
+NOTE: Output dataset means_nonpromo has 1 observations and 19 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA elasticity_nonpromo
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+NOTE: PROC PRINT data=elasticity_nonpromo
+
+NOTE: PROC PRINT completed: 1 observations printed, 17 variables

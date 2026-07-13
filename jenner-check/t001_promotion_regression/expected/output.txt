@@ -1,0 +1,659 @@
+
+  Obs  Discount_Applied  Promo_Code_Used  Shipping_Type  Subscription_Status  Gender     Category  Season  Frequency_of_Purchases  Age  Previous_Purchases  Review_Rating  Purchase_Amount__USD_
+-----  ----------------  ---------------  -------------  -------------------  ------  -----------  ------  ----------------------  ---  ------------------  -------------  ---------------------
+    1  Yes               Yes              Express        Yes                  Male    Clothing     Winter  Fortnightly              55                  14            3.1                     53
+    2  Yes               Yes              Express        Yes                  Male    Clothing     Summer  Monthly                  70                  18            4.2                     60
+    3  Yes               Yes              Free Shipping  Yes                  Male    Clothing     Spring  Fortnightly              50                  50            4.7                     91
+    4  Yes               Yes              Express        Yes                  Male    Footwear     Summer  Fortnightly              50                  29            4.6                     32
+    5  Yes               Yes              Standard       Yes                  Male    Clothing     Fall    Annually                 35                  40              4                     26
+    6  Yes               Yes              Free Shipping  Yes                  Male    Outerwear    Fall    Monthly                  51                  34            4.3                     25
+    7  Yes               Yes              Next Day Air   Yes                  Male    Accessories  Summer  Weekly                   20                  24            3.7                     39
+    8  Yes               Yes              Express        Yes                  Male    Outerwear    Spring  Quarterly                69                  32            4.2                     33
+    9  Yes               Yes              Next Day Air   Yes                  Male    Clothing     Spring  Annually                 38                   6            3.4                     89
+   10  Yes               Yes              Standard       Yes                  Male    Clothing     Winter  Bi-Weekly                28                  24            3.9                     90
+
+... 90 more observations (showing 10 of 100)
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: shopping_trend
+Observations:  100
+Variables:     12
+
+Variables (in alphabetical order):
+
+  #  Variable                Type    Len  Format  Label
+---  ----------------------  ----  -----  ------  -----
+  1  Age                      Num      8          
+  2  Category                Char     11          
+  3  Discount_Applied        Char      3          
+  4  Frequency_of_Purchases  Char     14          
+  5  Gender                  Char      6          
+  6  Previous_Purchases       Num      8          
+  7  Promo_Code_Used         Char      3          
+  8  Purchase_Amount__USD_    Num      8          
+  9  Review_Rating            Num      8          
+ 10  Season                  Char      6          
+ 11  Shipping_Type           Char     14          
+ 12  Subscription_Status     Char      3          
+
+-------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable                      N        Mean     Std Dev     Minimum     Maximum
+ -------------------------------------------------------------------------------
+ Purchase_Amount__USD_       100       56.18       23.59       20.00       99.00
+ -------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                              Cumulative    Cumulative
+Discount_Applied    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+No                         57     57.00           57        57.00
+Yes                        43     43.00          100       100.00
+
+                                             Cumulative    Cumulative
+Promo_Code_Used    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+No                        57     57.00           57        57.00
+Yes                       43     43.00          100       100.00
+
+                                            Cumulative    Cumulative
+Shipping_Type     Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+2-Day Shipping           23     23.00           23        23.00
+Express                  16     16.00           39        39.00
+Free Shipping            21     21.00           60        60.00
+Next Day Air             18     18.00           78        78.00
+Standard                 12     12.00           90        90.00
+Store Pickup             10     10.00          100       100.00
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : Purchase_Amount__USD_
+
+                                                                 N
+                                           Discount_Applied    Obs       Mean
+                                           ----------------------------------
+                                           No                   57      55.25
+                                           Yes                  43      57.42
+                                           ----------------------------------
+
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : Purchase_Amount__USD_
+
+                                                                N
+                                           Promo_Code_Used    Obs       Mean
+                                           ---------------------------------
+                                           No                  57      55.25
+                                           Yes                 43      57.42
+                                           ---------------------------------
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : Purchase_Amount__USD_
+
+                                                                N
+                                            Shipping_Type     Obs       Mean
+                                            --------------------------------
+                                            2-Day Shipping     23      52.65
+                                            Express            16      63.44
+                                            Free Shipping      21      55.19
+                                            Next Day Air       18      46.89
+                                            Standard           12      58.08
+                                            Store Pickup       10      69.20
+                                            --------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable         N           Mean        Std Dev        Minimum        Maximum
+ ------------------------------------------------------------------------------
+ Age            100     46.2400000     15.0923889     18.0000000     70.0000000
+ ------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+Gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Female           32     32.00           32        32.00
+Male             68     68.00          100       100.00
+
+                                                 Cumulative    Cumulative
+Subscription_Status    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+No                            73     73.00           73        73.00
+Yes                           27     27.00          100       100.00
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : Purchase_Amount__USD_
+
+                                                              N
+                                             Category       Obs       Mean
+                                             -----------------------------
+                                             Accessories     36      55.39
+                                             Clothing        42      58.02
+                                             Footwear        14      61.64
+                                             Outerwear        8      40.50
+                                             -----------------------------
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : Purchase_Amount__USD_
+
+                                                            N
+                                                Season    Obs       Mean
+                                                ------------------------
+                                                Fall       22      55.77
+                                                Spring     27      56.48
+                                                Summer     23      58.13
+                                                Winter     28      54.61
+                                                ------------------------
+
+---------------------------------------------------------------------------------------------------
+|                                               |              Purchase_Amount__USD_              |
+|                                               |-------------------------------------------------|
+|                                               |    N    |  MEAN   | MEDIAN  |   MIN   |   MAX   |
+|-----------------------------------------------+---------+---------+---------+---------+---------|
+|Discount_Applied|Promo_Code_Used|Shipping_Type |         |         |         |         |         |
+|----------------+---------------+--------------|         |         |         |         |         |
+|No              |No             |2-Day Shipping|    15.00|    47.07|    44.00|    20.00|    96.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Express       |     7.00|    63.00|    57.00|    40.00|    88.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Free Shipping |     9.00|    54.89|    62.00|    21.00|    94.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Next Day Air  |    11.00|    47.27|    45.00|    20.00|    90.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Standard      |     8.00|    57.00|    60.50|    24.00|    89.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Store Pickup  |     7.00|    76.00|    79.00|    32.00|    99.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |ALL           |    57.00|    55.25|    54.00|    20.00|    99.00|
+|                |---------------+--------------+---------+---------+---------+---------+---------|
+|                |ALL            |2-Day Shipping|    15.00|    47.07|    44.00|    20.00|    96.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Express       |     7.00|    63.00|    57.00|    40.00|    88.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Free Shipping |     9.00|    54.89|    62.00|    21.00|    94.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Next Day Air  |    11.00|    47.27|    45.00|    20.00|    90.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Standard      |     8.00|    57.00|    60.50|    24.00|    89.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Store Pickup  |     7.00|    76.00|    79.00|    32.00|    99.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |ALL           |    57.00|    55.25|    54.00|    20.00|    99.00|
+|----------------+---------------+--------------+---------+---------+---------+---------+---------|
+|Yes             |Promo_Code_Used|Shipping_Type |         |         |         |         |         |
+|                |---------------|--------------|         |         |         |         |         |
+|                |Yes            |2-Day Shipping|     8.00|    63.12|    63.00|    40.00|    94.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Express       |     9.00|    63.78|    62.00|    32.00|    91.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Free Shipping |    12.00|    55.42|    50.50|    25.00|    91.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Next Day Air  |     7.00|    46.29|    39.00|    23.00|    89.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Standard      |     4.00|    60.25|    59.00|    26.00|    97.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Store Pickup  |     3.00|    53.33|    69.00|    20.00|    71.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |ALL           |    43.00|    57.42|    59.00|    20.00|    97.00|
+|                |---------------+--------------+---------+---------+---------+---------+---------|
+|                |ALL            |2-Day Shipping|     8.00|    63.12|    63.00|    40.00|    94.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Express       |     9.00|    63.78|    62.00|    32.00|    91.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Free Shipping |    12.00|    55.42|    50.50|    25.00|    91.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Next Day Air  |     7.00|    46.29|    39.00|    23.00|    89.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Standard      |     4.00|    60.25|    59.00|    26.00|    97.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Store Pickup  |     3.00|    53.33|    69.00|    20.00|    71.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |ALL           |    43.00|    57.42|    59.00|    20.00|    97.00|
+|----------------+---------------+--------------+---------+---------+---------+---------+---------|
+|ALL             |No             |2-Day Shipping|    15.00|    47.07|    44.00|    20.00|    96.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Express       |     7.00|    63.00|    57.00|    40.00|    88.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Free Shipping |     9.00|    54.89|    62.00|    21.00|    94.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Next Day Air  |    11.00|    47.27|    45.00|    20.00|    90.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Standard      |     8.00|    57.00|    60.50|    24.00|    89.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Store Pickup  |     7.00|    76.00|    79.00|    32.00|    99.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |ALL           |    57.00|    55.25|    54.00|    20.00|    99.00|
+|                |---------------+--------------+---------+---------+---------+---------+---------|
+|                |Yes            |2-Day Shipping|     8.00|    63.12|    63.00|    40.00|    94.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Express       |     9.00|    63.78|    62.00|    32.00|    91.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Free Shipping |    12.00|    55.42|    50.50|    25.00|    91.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Next Day Air  |     7.00|    46.29|    39.00|    23.00|    89.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Standard      |     4.00|    60.25|    59.00|    26.00|    97.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Store Pickup  |     3.00|    53.33|    69.00|    20.00|    71.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |ALL           |    43.00|    57.42|    59.00|    20.00|    97.00|
+|                |---------------+--------------+---------+---------+---------+---------+---------|
+|                |ALL            |2-Day Shipping|    23.00|    52.65|    53.00|    20.00|    96.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Express       |    16.00|    63.44|    61.00|    32.00|    91.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Free Shipping |    21.00|    55.19|    51.00|    21.00|    94.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Next Day Air  |    18.00|    46.89|    44.50|    20.00|    90.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Standard      |    12.00|    58.08|    60.50|    24.00|    97.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |Store Pickup  |    10.00|    69.20|    73.50|    20.00|    99.00|
+|                |               |--------------+---------+---------+---------+---------+---------|
+|                |               |ALL           |   100.00|    56.18|    54.50|    20.00|    99.00|
+---------------------------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       115.73348    115.73348      0.21    0.6507
+Error                  98     54995.02652    561.17374                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          23.68911    R-Square            0.0021
+Dependent Mean      56.18000    Adj R-Sq           -0.0081
+Coeff Var         42.16644
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  55.24561         3.13770     17.61    <.0001
+Discount          1   2.17299         4.78495      0.45    0.6507
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL2                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       115.73348    115.73348      0.21    0.6507
+Error                  98     54995.02652    561.17374                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          23.68911    R-Square            0.0021
+Dependent Mean      56.18000    Adj R-Sq           -0.0081
+Coeff Var         42.16644
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  55.24561         3.13770     17.61    <.0001
+PromoCode         1   2.17299         4.78495      0.45    0.6507
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL3                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   6      4534.32252    755.72042      1.39    0.2270
+Error                  93     50576.43748    543.83266                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          23.32022    R-Square            0.0823
+Dependent Mean      56.18000    Adj R-Sq            0.0231
+Coeff Var         41.50983
+
+                             Parameter Estimates                             
+
+Variable                    DF   Estimate  Standard Error   t Value  Pr > |t|
+--------------------  --------  ---------  --------------  --------  --------
+Intercept                    1   57.42067         6.92157      8.30    <.0001
+PromoCode                    1    1.98798         4.82683      0.41    0.6814
+Shipping_2Day                1   -5.45997         8.30477     -0.66    0.5125
+Shipping_Express             1    4.89859         8.97399      0.55    0.5865
+Shipping_Free                1   -3.36619         8.51686     -0.40    0.6936
+Shipping_NextDay             1  -11.30489         8.69507     -1.30    0.1968
+Shipping_StorePickup         1   11.18293         9.98642      1.12    0.2657
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL4                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   7      4537.83451    648.26207      1.18    0.3224
+Error                  92     50572.92549    549.70571                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          23.44580    R-Square            0.0823
+Dependent Mean      56.18000    Adj R-Sq            0.0125
+Coeff Var         41.73336
+
+                             Parameter Estimates                             
+
+Variable                    DF   Estimate  Standard Error   t Value  Pr > |t|
+--------------------  --------  ---------  --------------  --------  --------
+Intercept                    1   57.39306         6.96741      8.24    <.0001
+PromoCode                    1    1.61973         6.69147      0.24    0.8093
+Shipping_2Day                1   -5.38272         8.40524     -0.64    0.5235
+Shipping_Express             1    4.87021         9.02930      0.54    0.5909
+Shipping_Free                1   -3.35727         8.56345     -0.39    0.6959
+Shipping_NextDay             1  -11.26772         8.75425     -1.29    0.2013
+Shipping_StorePickup         1   11.20073        10.04267      1.12    0.2676
+Subscriber                   1    0.60144         7.52454      0.08    0.9365
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL5                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   9      5799.00918    644.33435      1.18    0.3200
+Error                  90     49311.75082    547.90834                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          23.40744    R-Square            0.1052
+Dependent Mean      56.18000    Adj R-Sq            0.0157
+Coeff Var         41.66508
+
+                             Parameter Estimates                             
+
+Variable                    DF   Estimate  Standard Error   t Value  Pr > |t|
+--------------------  --------  ---------  --------------  --------  --------
+Intercept                    1   70.06394        10.92800      6.41    <.0001
+PromoCode                    1    3.59590         7.62662      0.47    0.6384
+Shipping_2Day                1   -6.30981         8.43068     -0.75    0.4561
+Shipping_Express             1    7.78892         9.23994      0.84    0.4015
+Shipping_Free                1   -3.44277         8.67343     -0.40    0.6924
+Shipping_NextDay             1  -11.53792         8.77200     -1.32    0.1917
+Shipping_StorePickup         1   10.13426        10.25505      0.99    0.3257
+Subscriber                   1   -1.10551         7.60134     -0.15    0.8847
+Age                          1   -0.23851         0.16534     -1.44    0.1526
+Male                         1   -3.10500         6.49295     -0.48    0.6337
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL6                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  15      8385.04178    559.00279      1.00    0.4582
+Error                  84     46725.71822    556.25855                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          23.58513    R-Square            0.1521
+Dependent Mean      56.18000    Adj R-Sq            0.0007
+Coeff Var         41.98137
+
+                             Parameter Estimates                             
+
+Variable                    DF   Estimate  Standard Error   t Value  Pr > |t|
+--------------------  --------  ---------  --------------  --------  --------
+Intercept                    1   70.42765        13.34595      5.28    <.0001
+PromoCode                    1    4.30799         7.99955      0.54    0.5916
+Shipping_2Day                1   -7.10363         8.80517     -0.81    0.4221
+Shipping_Express             1    8.28254         9.57498      0.87    0.3895
+Shipping_Free                1   -2.69831         9.26612     -0.29    0.7716
+Shipping_NextDay             1  -12.66209         8.97273     -1.41    0.1619
+Shipping_StorePickup         1    8.99875        10.69484      0.84    0.4025
+Subscriber                   1   -1.45963         7.99582     -0.18    0.8556
+Age                          1   -0.19367         0.17003     -1.14    0.2579
+Male                         1   -4.11221         6.71530     -0.61    0.5420
+Category_Clothing            1    1.10303         5.95286      0.19    0.8534
+Category_Footwear            1    6.32749         7.78027      0.81    0.4184
+Category_Outerwear           1  -16.06337         9.80454     -1.64    0.1051
+Season_Spring                1   -2.35377         7.22658     -0.33    0.7455
+Season_Summer                1   -2.18109         7.28547     -0.30    0.7654
+Season_Winter                1   -2.23828         7.12622     -0.31    0.7542
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL7                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  21     10059.19396    479.00924      0.83    0.6766
+Error                  78     45051.56604    577.58418                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          24.03298    R-Square            0.1825
+Dependent Mean      56.18000    Adj R-Sq           -0.0376
+Coeff Var         42.77854
+
+                             Parameter Estimates                             
+
+Variable                    DF   Estimate  Standard Error   t Value  Pr > |t|
+--------------------  --------  ---------  --------------  --------  --------
+Intercept                    1   72.43722        15.63113      4.63    <.0001
+PromoCode                    1    2.12154         8.61203      0.25    0.8061
+Shipping_2Day                1   -7.06787         9.10409     -0.78    0.4399
+Shipping_Express             1    6.88742         9.92325      0.69    0.4897
+Shipping_Free                1   -3.40346         9.55457     -0.36    0.7226
+Shipping_NextDay             1  -12.35379         9.34040     -1.32    0.1898
+Shipping_StorePickup         1    9.19964        11.14230      0.83    0.4115
+Subscriber                   1    2.13028         8.66594      0.25    0.8065
+Age                          1   -0.17897         0.18285     -0.98    0.3307
+Male                         1   -4.03204         6.98950     -0.58    0.5657
+Category_Clothing            1   -0.83328         6.40891     -0.13    0.8969
+Category_Footwear            1    4.94403         8.24755      0.60    0.5506
+Category_Outerwear           1  -16.11100        10.18734     -1.58    0.1178
+Season_Spring                1   -3.26046         7.75492     -0.42    0.6753
+Season_Summer                1   -2.92007         7.76734     -0.38    0.7080
+Season_Winter                1   -3.16835         7.45255     -0.43    0.6719
+Freq_Annually                1   -2.73818         9.45848     -0.29    0.7730
+Freq_BiWeekly                1    9.79210         9.79524      1.00    0.3206
+Freq_Every3Mon               1   -0.00000         0.00000     -0.51    0.6092
+Freq_Fortnightly             1   -2.94121         7.54565     -0.39    0.6978
+Freq_Quarterly               1   -8.27621        10.41204     -0.79    0.4291
+Freq_Weekly                  1    3.59698         7.32847      0.49    0.6249
+Previous_Purchases           1   -0.03498         0.18888     -0.19    0.8536
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL8                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  22     10281.44108    467.33823      0.80    0.7130
+Error                  77     44829.31892    582.19895                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          24.12880    R-Square            0.1866
+Dependent Mean      56.18000    Adj R-Sq           -0.0459
+Coeff Var         42.94909
+
+                             Parameter Estimates                             
+
+Variable                    DF   Estimate  Standard Error   t Value  Pr > |t|
+--------------------  --------  ---------  --------------  --------  --------
+Intercept                    1   63.41116        21.44069      2.96    0.0041
+PromoCode                    1    2.30874         8.65168      0.27    0.7903
+Shipping_2Day                1   -6.52746         9.18214     -0.71    0.4793
+Shipping_Express             1    7.55715        10.02161      0.75    0.4531
+Shipping_Free                1   -2.85630         9.63345     -0.30    0.7676
+Shipping_NextDay             1  -11.85743         9.41199     -1.26    0.2115
+Shipping_StorePickup         1    9.32871        11.18867      0.83    0.4070
+Subscriber                   1    1.79182         8.71772      0.21    0.8377
+Age                          1   -0.17712         0.18360     -0.96    0.3377
+Male                         1   -5.06236         7.21278     -0.70    0.4849
+Category_Clothing            1   -0.37348         6.47735     -0.06    0.9542
+Category_Footwear            1    4.40488         8.32629      0.53    0.5983
+Category_Outerwear           1  -16.51020        10.24835     -1.61    0.1113
+Season_Spring                1   -3.82140         7.83860     -0.49    0.6273
+Season_Summer                1   -2.72384         7.80477     -0.35    0.7280
+Season_Winter                1   -2.93395         7.49188     -0.39    0.6964
+Freq_Annually                1   -2.17948         9.53915     -0.23    0.8199
+Freq_BiWeekly                1   10.71003         9.94588      1.08    0.2849
+Freq_Every3Mon               1    0.00000         0.00000      1.37    0.1752
+Freq_Fortnightly             1   -2.79053         7.57966     -0.37    0.7138
+Freq_Quarterly               1   -8.39497        10.45532     -0.80    0.4245
+Freq_Weekly                  1    4.43832         7.48264      0.59    0.5548
+Previous_Purchases           1   -0.04203         0.18998     -0.22    0.8255
+Review_Rating                1    2.42962         3.93239      0.62    0.5385
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  22     10281.44108    467.33823      0.80    0.7130
+Error                  77     44829.31892    582.19895                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          24.12880    R-Square            0.1866
+Dependent Mean      56.18000    Adj R-Sq           -0.0459
+Coeff Var         42.94909
+
+                             Parameter Estimates                             
+
+Variable                    DF   Estimate  Standard Error   t Value  Pr > |t|
+--------------------  --------  ---------  --------------  --------  --------
+Intercept                    1   63.41116        21.44069      2.96    0.0041
+PromoCode                    1    2.30874         8.65168      0.27    0.7903
+Shipping_2Day                1   -6.52746         9.18214     -0.71    0.4793
+Shipping_Express             1    7.55715        10.02161      0.75    0.4531
+Shipping_Free                1   -2.85630         9.63345     -0.30    0.7676
+Shipping_NextDay             1  -11.85743         9.41199     -1.26    0.2115
+Shipping_StorePickup         1    9.32871        11.18867      0.83    0.4070
+Subscriber                   1    1.79182         8.71772      0.21    0.8377
+Age                          1   -0.17712         0.18360     -0.96    0.3377
+Male                         1   -5.06236         7.21278     -0.70    0.4849
+Category_Clothing            1   -0.37348         6.47735     -0.06    0.9542
+Category_Footwear            1    4.40488         8.32629      0.53    0.5983
+Category_Outerwear           1  -16.51020        10.24835     -1.61    0.1113
+Season_Spring                1   -3.82140         7.83860     -0.49    0.6273
+Season_Summer                1   -2.72384         7.80477     -0.35    0.7280
+Season_Winter                1   -2.93395         7.49188     -0.39    0.6964
+Freq_Annually                1   -2.17948         9.53915     -0.23    0.8199
+Freq_BiWeekly                1   10.71003         9.94588      1.08    0.2849
+Freq_Every3Mon               1    0.00000         0.00000      1.37    0.1752
+Freq_Fortnightly             1   -2.79053         7.57966     -0.37    0.7138
+Freq_Quarterly               1   -8.39497        10.45532     -0.80    0.4245
+Freq_Weekly                  1    4.43832         7.48264      0.59    0.5548
+Previous_Purchases           1   -0.04203         0.18998     -0.22    0.8255
+Review_Rating                1    2.42962         3.93239      0.62    0.5385
+
+                                                  The MEANS Procedure
+
+ Variable                        Mean
+ ------------------------------------
+ Purchase_Amount__USD_     56.1800000
+ PromoCode                  0.4300000
+ Shipping_2Day              0.2300000
+ Shipping_Express           0.1600000
+ Shipping_Free              0.2100000
+ Shipping_NextDay           0.1800000
+ Shipping_StorePickup       0.1000000
+ Subscriber                 0.2700000
+ Age                       46.2400000
+ Male                       0.6800000
+ Category_Clothing          0.4200000
+ Category_Footwear          0.1400000
+ Category_Outerwear         0.0800000
+ Season_Spring              0.2700000
+ Season_Summer              0.2300000
+ Season_Winter              0.2800000
+ Freq_Annually              0.1000000
+ Freq_BiWeekly              0.0900000
+ Freq_Every3Mon             0.0000000
+ Freq_Fortnightly           0.1800000
+ Freq_Quarterly             0.0800000
+ Freq_Weekly                0.1900000
+ Previous_Purchases        25.7000000
+ Review_Rating              3.7140000
+ ------------------------------------
+
+
+  Obs  Model   E_PromoCode    E_Ship_2Day  E_Ship_Express    E_Ship_Free  E_Ship_NextDay  E_Ship_StorePickup  E_Subscriber          E_Age         E_Male  E_Cat_Clothing  E_Cat_Footwear  E_Cat_Outerwear  E_Season_Spring  E_Season_Summer  E_Season_Winter  E_Freq_Annually  E_Freq_BiWeekly  E_Freq_Every3Mon  E_Freq_Fortnightly  E_Freq_Quarterly  E_Freq_Weekly  E_PreviousPurchases  E_ReviewRating
+-----  -----  ------------  -------------  --------------  -------------  --------------  ------------------  ------------  -------------  -------------  --------------  --------------  ---------------  ---------------  ---------------  ---------------  ---------------  ---------------  ----------------  ------------------  ----------------  -------------  -------------------  --------------
+    1  Full   0.0176710328  -0.0267233101    0.0215226733  -0.0106767911   -0.0379910511        0.0166050402    0.00861145  -0.1457812516  -0.0612745368   -0.0027921354    0.0109769113    -0.0235104345    -0.0183655768    -0.0111513721    -0.0146227528    -0.0038794516     0.0171574065                 0       -0.0089408377     -0.0119543955   0.0150103521        -0.0192248267    0.1606197509
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   7      4537.83451    648.26207      1.18    0.3224
+Error                  92     50572.92549    549.70571                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          23.44580    R-Square            0.0823
+Dependent Mean      56.18000    Adj R-Sq            0.0125
+Coeff Var         41.73336
+
+                             Parameter Estimates                             
+
+Variable                    DF   Estimate  Standard Error   t Value  Pr > |t|
+--------------------  --------  ---------  --------------  --------  --------
+Intercept                    1   57.39306         6.96741      8.24    <.0001
+PromoCode                    1    1.61973         6.69147      0.24    0.8093
+Shipping_2Day                1   -5.38272         8.40524     -0.64    0.5235
+Shipping_Express             1    4.87021         9.02930      0.54    0.5909
+Shipping_Free                1   -3.35727         8.56345     -0.39    0.6959
+Shipping_NextDay             1  -11.26772         8.75425     -1.29    0.2013
+Shipping_StorePickup         1   11.20073        10.04267      1.12    0.2676
+Subscriber                   1    0.60144         7.52454      0.08    0.9365
+
+
+  Obs      Model   E_PromoCode    E_Ship_2Day  E_Ship_Express    E_Ship_Free  E_Ship_NextDay  E_Ship_StorePickup  E_Subscriber
+-----  ---------  ------------  -------------  --------------  -------------  --------------  ------------------  ------------
+    1  PromoOnly  0.0123973662  -0.0220367784     0.013870299  -0.0125494139   -0.0361016396        0.0199372189  0.0028905018
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                       Dependent Variable: Purchase_Amount__USD_                                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  15      5394.86106    359.65740      0.61    0.8609
+Error                  84     49715.89894    591.85594                    
+Corrected Total        99     55110.76000                                 
+
+Root MSE          24.32809    R-Square            0.0979
+Dependent Mean      56.18000    Adj R-Sq           -0.0632
+Coeff Var         43.30383
+
+                            Parameter Estimates                            
+
+Variable                  DF   Estimate  Standard Error   t Value  Pr > |t|
+------------------  --------  ---------  --------------  --------  --------
+Intercept                  1   53.00886        19.15683      2.77    0.0070
+Age                        1   -0.10692         0.17773     -0.60    0.5491
+Male                       1   -3.46869         5.63713     -0.62    0.5400
+Review_Rating              1    2.97513         3.92110      0.76    0.4501
+Previous_Purchases         1   -0.03742         0.18340     -0.20    0.8388
+Category_Clothing          1    1.23293         5.89923      0.21    0.8350
+Category_Footwear          1    3.39345         8.12646      0.42    0.6773
+Category_Outerwear         1  -14.99627         9.89267     -1.52    0.1333
+Season_Spring              1   -1.38582         7.48285     -0.19    0.8535
+Season_Summer              1   -1.11225         7.77452     -0.14    0.8866
+Season_Winter              1   -2.65546         7.25217     -0.37    0.7152
+Freq_Annually              1    0.07129         9.45971      0.01    0.9940
+Freq_BiWeekly              1   14.91870         9.74246      1.53    0.1295
+Freq_Every3Mon             1   -0.00000         0.00000     -0.58    0.5667
+Freq_Fortnightly           1    0.75616         7.26396      0.10    0.9173
+Freq_Quarterly             1   -7.06019        10.13453     -0.70    0.4879
+Freq_Weekly                1    5.49939         7.34787      0.75    0.4563
+
+
+  Obs     Model          E_Age         E_Male      E_Review    E_PrevPurch   E_Cat_Cloth    E_Cat_Foot      E_Cat_Out       E_Spring       E_Summer       E_Winter    E_Freq_Ann     E_Freq_BW  E_Freq_3Mon   E_Freq_Fort     E_Freq_Qtr   E_Freq_Week
+-----  --------  -------------  -------------  ------------  -------------  ------------  ------------  -------------  -------------  -------------  -------------  ------------  ------------  -----------  ------------  -------------  ------------
+    1  NonPromo  -0.0879991829  -0.0419849024  0.1966828158  -0.0171179075  0.0092173756  0.0084564534  -0.0213546096  -0.0066602059  -0.0045535522  -0.0132347371  0.0001268874  0.0238996658            0  0.0024227357  -0.0100536735  0.0185988696
+
