@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-13T03:36:05Z",
+  "_captured_run_id": "r_0471e3894b8344579170211316dfecb9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote shopping_trend (100 rows, 12 columns).",
+    "NOTE: Wrote shoptrend_final (100 rows, 25 columns).",
+    "NOTE: PROC REG: processed 8 job(s) in batch",
+    "NOTE: OUTEST dataset est_increment_reg written with 1 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

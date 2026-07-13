@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_promotion_regression",
+  "source_file": "code/01_analysis.sas",
+  "source_blob_sha": "d8bceaf11e9ddc12f706453954a75c30a719dc2d",
+  "source_commit": "cf7248a32e9362083a8145ff0426ea9162e84dee",
+  "notes": "Full promotion-impact analysis (8 incremental PROC REG models + 2 consolidated models + elasticity DATA steps, plus PROC MEANS/FREQ/TABULATE exploratory blocks) run verbatim. Only substitution: the leading PROC IMPORT of data/shopping_trends.csv is replaced by an inline DATALINES DATA step producing the same shopping_trend dataset with the same 12 variables, sampling 100 rows across the full transaction file so the regression design matrix is full rank. All downstream analysis is byte-identical to the author's code."
+}
